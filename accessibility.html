@@ -1,221 +1,32 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en-CA">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Accessibility — MECC</title>
-<meta name="description" content="MECC's accessibility commitment — WCAG 2.2 AA conformance, AODA compliance, and inclusive design practices across all training products." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/site.css" />
-<link rel="icon" href="assets/mecc_mark_32.png" sizes="32x32" type="image/png" />
-<link rel="apple-touch-icon" href="assets/mecc_mark_180.png" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accessibility | MECC</title>
+<meta name="description" content="A company that teaches accessibility should be accessible. Here is where this website stands.">
+<link rel="stylesheet" href="assets/site.css?v=3">
+<link rel="icon" href="assets/mecc_mark_32.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/mecc_mark_180.png">
 </head>
 <body>
-
-<nav class="nav" aria-label="Primary">
-  <a href="index.html" class="nav-brand"><img src="assets/mecc_logo_horizontal_dark.svg" alt="MECC" class="nav-logo nav-logo-dark" /><img src="assets/mecc_logo_horizontal_light.svg" alt="MECC" class="nav-logo nav-logo-light" /></a>
-  <div class="nav-links">
-    <a href="index.html">Home</a>
-    <a href="services.html">Services</a>
-    <a href="products.html">Products</a>
-    <a href="approach.html">Approach</a>
-    <a href="evidence.html">Evidence</a>
-    <a href="about.html">About</a>
-  </div>
-  <a href="contact.html" class="nav-cta">Contact</a>
-  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
-
-<section class="page-hero">
-  <div class="container">
-    <span class="eyebrow">Accessibility</span>
-    <h1 class="display-xl" style="margin-top:28px;max-width:18ch;color:#fff">A company that trains accessibility must be <em style="color:var(--gold);font-style:italic">accessible</em>. Here is our evidence.</h1>
-    <p class="lede" style="margin-top:32px">This is not boilerplate. This is the document by which we ask to be held to account — by our buyers, by disability communities, and by every clinician who uses our product.</p>
-  </div>
-</section>
-
-<!-- CONFORMANCE -->
-<section class="bg-paper">
-  <div class="container">
-    <div class="section-head between"><span class="gold-rule"></span><span class="section-label">Conformance</span><span class="mono muted">Last audited [audit date] · [auditor name]</span></div>
-    <div class="grid-2" style="gap:80px;align-items:start">
-      <div class="reveal">
-        <h2 class="display-l" style="max-width:18ch;text-wrap:balance">WCAG 2.2 Level AA. Conformant. With named contact.</h2>
-        <p class="body-large" style="margin-top:28px">Every page of this site is authored, reviewed, and automatically tested against WCAG 2.2 Level AA. Manual keyboard and screen-reader review is completed by a human before any page ships. The audit is renewed annually by a third-party accessibility firm; the most recent audit letter is linked below.</p>
-        <a href="#" class="btn btn-ink" style="margin-top:24px">Download audit letter · PDF <span class="arrow"></span></a>
-      </div>
-      <div class="a11y-scorecard reveal">
-        <div class="a11y-score">
-          <div class="mono">WCAG 2.2 Level AA</div>
-          <div class="serif score-big">[stat]<span>%</span></div>
-          <div class="mono muted">[stat] / 50 success criteria conformant</div>
-        </div>
-        <div class="a11y-score">
-          <div class="mono">WCAG 2.2 Level AAA</div>
-          <div class="serif score-big">[stat]<span>%</span></div>
-          <div class="mono muted">[stat] / 29 in progress</div>
-        </div>
-        <div class="a11y-score">
-          <div class="mono">Axe-core regressions, 30 days</div>
-          <div class="serif score-big">0</div>
-          <div class="mono muted">Enforced at merge</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- VPAT / ROADMAP -->
-<section class="bg-paper2">
-  <div class="container">
-    <div class="section-head"><span class="gold-rule"></span><span class="section-label">Roadmap</span></div>
-    <h2 class="display-l head-limit reveal">What is fully met, what is in progress, what is planned.</h2>
-    <div class="roadmap">
-      <div class="roadmap-row">
-        <span class="mono status met">MET</span>
-        <div>
-          <div class="serif roadmap-title">WCAG 2.2 AA — all 50 criteria</div>
-          <p>Perceivable, operable, understandable, robust. Keyboard operation, focus visibility, reduced-motion support, screen-reader labels.</p>
-        </div>
-      </div>
-      <div class="roadmap-row">
-        <span class="mono status met">MET</span>
-        <div>
-          <div class="serif roadmap-title">Colour contrast — 4.5:1 minimum, 7:1 for primary text</div>
-          <p>Verified with a contrast checker on every token in the design system. The primary type pair passes AAA for normal text.</p>
-        </div>
-      </div>
-      <div class="roadmap-row">
-        <span class="mono status progress">IN PROGRESS</span>
-        <div>
-          <div class="serif roadmap-title">Sign-language alternative for demo video</div>
-          <p>ASL and LSQ interpretation in production for the product demo. Scheduled for [date].</p>
-        </div>
-      </div>
-      <div class="roadmap-row">
-        <span class="mono status progress">IN PROGRESS</span>
-        <div>
-          <div class="serif roadmap-title">Plain-language summaries on every marketing page</div>
-          <p>Grade-eight plain-language version of each page, hosted alongside the primary version. Scheduled for [date].</p>
-        </div>
-      </div>
-      <div class="roadmap-row">
-        <span class="mono status planned">PLANNED</span>
-        <div>
-          <div class="serif roadmap-title">Voice-navigation tested to JAWS &amp; VoiceOver parity</div>
-          <p>Third-party testing with lived-experience users across JAWS, NVDA, VoiceOver, and TalkBack. [date].</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- REPORT AN ISSUE -->
-<section class="bg-paper">
-  <div class="container">
-    <div class="section-head"><span class="gold-rule"></span><span class="section-label">Report an issue</span></div>
-    <div class="grid-2" style="gap:80px">
-      <div>
-        <h2 class="display-l" style="max-width:18ch">If the site fails you, we want to know. Within five business days.</h2>
-      </div>
-      <div>
-        <div class="report">
-          <div class="report-row"><span class="mono">Email</span><a href="mailto:info@m-ecc.com" style="color:var(--accent)">info@m-ecc.com</a></div>
-          <div class="report-row"><span class="mono">Phone / TTY</span><span>[phone number] · relay accepted</span></div>
-          <div class="report-row"><span class="mono">Response SLA</span><span>Within five business days · named responder</span></div>
-          <div class="report-row"><span class="mono">Resolution</span><span>Fix merged, tested, and confirmed with you — or a written explanation of the constraint and timeline</span></div>
-          <div class="report-row"><span class="mono">Accountability</span><span>MECC leadership · personally</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- DESIGN DECISIONS -->
-<section class="bg-paper">
-  <div class="container">
-    <div class="section-head"><span class="gold-rule"></span><span class="section-label">Design decisions</span></div>
-    <h2 class="display-l head-limit reveal">What we decided. Why we decided it.</h2>
-    <ul class="decisions reveal">
-      <li><div><strong>17px body type, 1.6 line-height.</strong> Above the 16px AAA readability floor. Readers with low vision can enlarge to 200% with no layout reflow.</div></li>
-      <li><div><strong>No autoplay, no motion without consent.</strong> The site honours prefers-reduced-motion. All transitions degrade to cross-fades at the system level.</div></li>
-      <li><div><strong>Keyboard-first focus.</strong> Every interactive element has a visible focus ring. Tab order matches visual order. No focus traps except on modal dialogs, and those are labelled.</div></li>
-      <li><div><strong>No colour alone.</strong> Every state conveyed by colour is also conveyed by label, shape, or position. If you remove colour, the hierarchy still reads.</div></li>
-      <li><div><strong>No sensory-only CAPTCHA, ever.</strong> Forms use invisible anti-spam heuristics, never puzzles a user must see or hear.</div></li>
-      <li><div><strong>Plain-language pricing.</strong> Every tier is named, explained, and priced in plain language — not in a marketing euphemism.</div></li>
-    </ul>
-  </div>
-</section>
-
-<footer class="footer">
-  <div class="container">
-    <div class="row">
-      <div>
-        <div class="footer-brand"><img src="assets/mecc_logo_horizontal_dark.svg" alt="MECC" class="footer-logo" /></div>
-        <div class="footer-tag">Policy, made practice.</div>
-        <p style="margin-top:28px;max-width:38ch;color:var(--muted-on-dark);font-size:13px;line-height:1.6">Compliance training infrastructure for healthcare. Toronto, Canada.</p>
-        <div style="margin-top:24px" class="wcag-badge"><span class="dot"></span>WCAG 2.2 AA Conformant</div>
-      </div>
-      <div>
-        <p class="footer-heading">Services</p>
-        <a href="services.html">Training areas</a>
-        <a href="approach.html">Our approach</a>
-        <a href="evidence.html">Evidence</a>
-      </div>
-      <div>
-        <p class="footer-heading">Products</p>
-        <a href="products.html">Apps &amp; tools</a>
-        <a href="contact.html">Request a conversation</a>
-      </div>
-      <div>
-        <p class="footer-heading">Company</p>
-        <a href="about.html">About</a>
-        <a href="accessibility.html">Accessibility</a>
-      </div>
-    </div>
-    <div class="footer-legal">
-      <div>© 2026 Modernized Equity Compliance Consulting Inc. · Toronto, Ontario, Canada</div>
-      <div>
-        <a href="accessibility.html" style="display:inline-block;margin-right:18px">Accessibility Statement</a>
-        <a href="#" style="display:inline-block;margin-right:18px">Privacy (PIPEDA/PHIPA)</a>
-        <a href="#" style="display:inline-block">Terms</a>
-      </div>
-    </div>
-  </div>
-</footer>
-
-<style>
-.a11y-scorecard { display: grid; grid-template-columns: 1fr; gap: 0; border: 1px solid var(--rule-light); }
-.a11y-score { padding: 32px; border-bottom: 1px solid var(--rule-light); }
-.a11y-score:last-child { border-bottom: 0; }
-.score-big { font-size: 72px; line-height: 1; color: var(--accent); margin: 8px 0; letter-spacing: -0.02em; }
-.score-big span { font-size: 0.45em; color: var(--muted-2); }
-
-.roadmap { border-top: 1px solid var(--rule-light); margin-top: 40px; }
-.roadmap-row { display: grid; grid-template-columns: 160px 1fr; gap: 32px; padding: 32px 0; border-bottom: 1px solid var(--rule-light); align-items: start; }
-.roadmap-title { font-size: 22px; margin-bottom: 8px; letter-spacing: -0.01em; }
-.roadmap-row p { font-size: 15.5px; color: var(--ink-2); line-height: 1.55; max-width: 60ch; }
-.status { font-size: 10.5px; padding: 6px 10px; display: inline-block; letter-spacing: 0.14em; }
-.status.met { background: var(--accent); color: #fff; }
-.status.progress { background: var(--gold); color: var(--navy); }
-.status.planned { border: 1px solid var(--muted); color: var(--muted-2); }
-
-.report { border-top: 1px solid var(--rule-light); }
-.report-row { display: grid; grid-template-columns: 160px 1fr; gap: 24px; padding: 18px 0; border-bottom: 1px solid var(--rule-light); color: var(--ink-2); font-size: 16px; }
-.report-row .mono { color: var(--accent); font-size: 11px; padding-top: 3px; }
-
-.decisions { list-style: none; padding: 0; margin: 40px 0 0; border-top: 1px solid var(--rule-light); }
-.decisions li { padding: 20px 0; border-bottom: 1px solid var(--rule-light); font-size: 16px; line-height: 1.6; color: var(--ink-2); }
-.decisions strong { color: var(--ink); font-weight: 500; }
-
-@media (max-width: 980px) {
-  .roadmap-row, .report-row { grid-template-columns: 1fr; gap: 10px; }
-}
-</style>
-<script src="assets/site.js"></script>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="w">
+<a href="index.html"><img src="assets/mecc_logo_horizontal_light.svg" alt="MECC home" width="162" height="46"></a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="courses.html">Courses</a><a href="academy.html">Academy</a><a href="webinars.html">Webinars</a><a href="strategy.html">Equity strategy</a><a href="about.html">About</a><a class="talk" href="contact.html">Talk to us</a></nav>
+</div></header>
+<main id="main">
+<div class="head "><div class="w"><h1>Accessibility</h1><p class="lead">A company that teaches accessibility should be accessible. Here is where this website stands.</p></div></div><section style="padding-top:0"><div class="w prose"><h2>Our target</h2><p>We design this website to meet Level AA of the Web Content Accessibility Guidelines, version 2.2, and check its pages with an automated testing tool. The typeface for body text, Atkinson Hyperlegible, was made for readers with low vision.</p><h2>What we have not done</h2><p>Automated tools find only some barriers. This site has not been audited by an outside accessibility firm, so we do not claim full conformance.</p><h2>Report a problem</h2><p>If something does not work for you, email <a href="mailto:admin@m-ecc.com">admin@m-ecc.com</a>. We aim to reply within five business days, then fix it or explain in writing why not and when.</p></div></section>
+</main>
+<footer><div class="w">
+<div class="foot">
+<div><img src="assets/mecc_logo_horizontal_dark.svg" alt="MECC" width="170" height="48"><p>Modernized Equity Compliance Consulting Inc.<br>Mississauga, Ontario</p><p><a href="mailto:admin@m-ecc.com">admin@m-ecc.com</a></p></div>
+<ul><li><a href="courses.html">Courses</a></li><li><a href="academy.html">Academy</a></li><li><a href="webinars.html">Webinars</a></li><li><a href="strategy.html">Equity strategy</a></li></ul>
+<ul><li><a href="proof.html">Who needs proof</a></li><li><a href="sample.html">Sample lesson</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+</div>
+<div class="legal"><span>© 2026 Modernized Equity Compliance Consulting Inc.</span><a href="accessibility.html">Accessibility</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+</div></footer>
+<script src="assets/site.js?v=3"></script>
 </body>
 </html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sample lesson | MECC</title>
+<meta name="description" content="A two-minute sample lesson on accommodation at work.">
+<link rel="stylesheet" href="assets/site.css?v=3">
+<link rel="icon" href="assets/mecc_mark_32.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/mecc_mark_180.png">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="w">
+<a href="index.html"><img src="assets/mecc_logo_horizontal_light.svg" alt="MECC home" width="162" height="46"></a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="courses.html">Courses</a><a href="academy.html">Academy</a><a href="webinars.html">Webinars</a><a href="strategy.html">Equity strategy</a><a href="about.html">About</a><a class="talk" href="contact.html">Talk to us</a></nav>
+</div></header>
+<main id="main">
+<div class="head "><div class="w"><h1>Sample lesson: “First, tell me your diagnosis”</h1><p class="lead">Two minutes, two decisions. It is written for people who manage others.</p></div></div>
+<section style="padding-top:0"><div class="w"><div class="lesson"><div class="bar" aria-hidden="true"><i id="bar"></i></div><div id="stage" tabindex="-1" style="outline:none"><p>This lesson needs JavaScript to run.</p></div></div>
+<p class="small" style="margin-top:22px">The people are invented. For the rules behind this lesson, look up “duty to accommodate” at the human rights commission for your province or territory. This is training, not legal advice.</p></div></section>
+</main>
+<footer><div class="w">
+<div class="foot">
+<div><img src="assets/mecc_logo_horizontal_dark.svg" alt="MECC" width="170" height="48"><p>Modernized Equity Compliance Consulting Inc.<br>Mississauga, Ontario</p><p><a href="mailto:admin@m-ecc.com">admin@m-ecc.com</a></p></div>
+<ul><li><a href="courses.html">Courses</a></li><li><a href="academy.html">Academy</a></li><li><a href="webinars.html">Webinars</a></li><li><a href="strategy.html">Equity strategy</a></li></ul>
+<ul><li><a href="proof.html">Who needs proof</a></li><li><a href="sample.html">Sample lesson</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+</div>
+<div class="legal"><span>© 2026 Modernized Equity Compliance Consulting Inc.</span><a href="accessibility.html">Accessibility</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+</div></footer>
+<script src="assets/site.js?v=3"></script>
+<script>
+{
+  const steps = [
+    {h: 'Priya asks for captions', t: ['Priya joins your weekly meeting by video. Afterward she writes to you:', '“Could we turn on captions? I miss a lot without them, because of a medical condition.”', 'You want to help. What do you ask?'],
+     o: [['“What is your diagnosis?”', false, 'You usually do not need a diagnosis to act on a request like this. Asking for one can feel like a test, and it does not tell you what would help.'],
+         ['“What would make the meetings work for you?”', true, 'This keeps the conversation on what she needs. You can turn the captions on today and check later that they are working.'],
+         ['“Can you get a doctor’s note first?”', false, 'A note can be reasonable when a need is unclear or complicated. Here the request is simple and costs nothing, so waiting only delays the help.']]},
+    {h: 'A teammate objects', t: ['The captions are on. Another teammate tells you:', '“They’re distracting. Can we go back to normal?”', 'What do you do?'],
+     o: [['Turn them off when Priya is away', false, 'That may be harmless, but it answers the wrong question. The teammate still thinks captions are a favour, and others may be relying on them quietly.'],
+         ['Explain that Priya asked for them because of a condition', false, 'That shares private information. Her reason is not yours to pass on.'],
+         ['Keep them on, and show how to hide them on your own screen', true, 'Most meeting tools let each person hide captions. Everyone gets what they need, and nobody’s privacy is given away.']]},
+    {h: 'What to remember', t: ['Ask what would help, not what is wrong.', 'Act quickly on simple requests.', 'Keep the reason private, even when a teammate asks.', 'Human rights laws across Canada require employers to accommodate disability, up to the point of undue hardship.']}
+  ];
+  const stage = document.getElementById('stage'), bar = document.getElementById('bar');
+  const el = (tag, text, cls) => { const e = document.createElement(tag); if (text) e.textContent = text; if (cls) e.className = cls; return e; };
+  function draw(n, focus) {
+    const s = steps[n]; stage.replaceChildren(el('h2', s.h)); bar.style.width = (n / (steps.length - 1) * 100) + '%';
+    if (!s.o) {
+      const ul = el('ul', '', 'lead'); s.t.forEach(x => ul.append(el('li', x)));
+      const acts = el('div', '', 'acts'), a = el('a', 'Ask about this course', 'btn'), b = el('button', 'Start again', 'btn alt');
+      a.href = 'contact.html?topic=course'; b.type = 'button'; b.addEventListener('click', () => draw(0, true)); acts.append(a, b); stage.append(ul, acts);
+    } else {
+      s.t.forEach(x => stage.append(el('p', x, 'lead')));
+      const box = el('div', '', 'opts'), fb = el('div', '', 'fb'); fb.setAttribute('aria-live', 'polite');
+      s.o.forEach(([text, right, why]) => {
+        const b = el('button', text); b.type = 'button';
+        b.addEventListener('click', () => {
+          b.classList.add(right ? 'yes' : 'no');
+          fb.replaceChildren(el('h3', right ? 'Yes, that works' : 'Not the best choice'), el('p', why)); fb.firstChild.style.marginBottom = '8px';
+          if (right) {
+            box.querySelectorAll('button').forEach(x => x.disabled = true);
+            const next = el('button', n === 0 ? 'Next situation' : 'See what to remember', 'btn'); next.type = 'button';
+            next.addEventListener('click', () => draw(n + 1, true)); fb.after(next); next.focus();
+          } else { b.disabled = true; fb.append(el('p', 'Try another answer.')); }
+        });
+        box.append(b);
+      });
+      stage.append(box, fb);
+    }
+    if (focus) stage.focus();
+  }
+  draw(0);
+}
+</script>
+</body>
+</html>

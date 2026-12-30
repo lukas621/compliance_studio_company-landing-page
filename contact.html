@@ -1,163 +1,56 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en-CA">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>Contact — MECC</title>
-<meta name="description" content="Start a conversation with MECC about compliance training for your institution." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500&family=Libre+Caslon+Display&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/site.css" />
-<link rel="icon" href="assets/mecc_mark_32.png" sizes="32x32" type="image/png" />
-<link rel="apple-touch-icon" href="assets/mecc_mark_180.png" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | MECC</title>
+<meta name="description" content="Contact MECC about training or equity strategy.">
+<link rel="stylesheet" href="assets/site.css?v=3">
+<link rel="icon" href="assets/mecc_mark_32.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/mecc_mark_180.png">
 </head>
-<body class="bg-dark">
-
-<nav class="nav" aria-label="Primary">
-  <a href="index.html" class="nav-brand"><img src="assets/mecc_logo_horizontal_dark.svg" alt="MECC" class="nav-logo nav-logo-dark" /><img src="assets/mecc_logo_horizontal_light.svg" alt="MECC" class="nav-logo nav-logo-light" /></a>
-  <div class="nav-links">
-    <a href="index.html">Home</a>
-    <a href="services.html">Services</a>
-    <a href="products.html">Products</a>
-    <a href="approach.html">Approach</a>
-    <a href="evidence.html">Evidence</a>
-    <a href="about.html">About</a>
-  </div>
-  <a href="contact.html" class="nav-cta active">Contact</a>
-  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
-
-<section class="contact-hero">
-  <div class="container">
-    <div class="contact-grid">
-      <div class="contact-left">
-        <span class="eyebrow" style="color:var(--gold)">Contact</span>
-        <h1 class="display-l" style="color:#fff;margin-top:24px;max-width:16ch;text-wrap:balance">Request a <em style="color:var(--gold);font-style:italic">diagnostic conversation</em>.</h1>
-        <p class="lede" style="margin-top:28px;color:#cfd5e1">Every first conversation is a working session about your institution's capability posture and the shape of the next engagement. Not a sales call. A diagnostic.</p>
-
-        <div class="sig">
-          <div class="sig-row">
-            <div><span class="mono">Format</span><div style="color:#fff;font-size:16px">30 minutes · video · no deck</div></div>
-            <div><span class="mono">Response</span><div style="color:#fff;font-size:16px">Within 48 hours · proposed agenda attached</div></div>
-          </div>
-          <div class="sig-row">
-            <div><span class="mono">Direct</span><a href="mailto:info@m-ecc.com" style="color:var(--gold);font-size:16px">info@m-ecc.com</a></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="contact-right">
-        <form id="contact-form" class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-          <input type="hidden" name="_subject" value="MECC — New contact request" />
-          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
-          <div class="ff">
-            <label for="name">Name</label>
-            <input id="name" name="name" type="text" required />
-          </div>
-          <div class="ff">
-            <label for="title">Title</label>
-            <input id="title" name="title" type="text" required placeholder="e.g. Chief Nursing Officer" />
-          </div>
-          <div class="ff">
-            <label for="institution">Institution</label>
-            <input id="institution" name="institution" type="text" required />
-          </div>
-          <div class="ff">
-            <label for="email">Institutional email</label>
-            <input id="email" name="email" type="email" required />
-          </div>
-          <div class="ff">
-            <label for="msg">What is the capability challenge you are facing?</label>
-            <textarea id="msg" name="message" rows="5" required placeholder="A paragraph is enough. Specifics help."></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">Send · Response within 48 hours <span class="arrow"></span></button>
-          <p class="mono" style="margin-top:18px;color:var(--muted-on-dark);font-size:10.5px">Submissions delivered to info@m-ecc.com via Formspree. No tracking, no newsletter enrolment, no third-party enrichment.</p>
-        </form>
-
-        <div class="sent" id="sent" aria-hidden="true">
-          <div class="serif" style="color:var(--gold);font-size:40px;line-height:1.1">Received.</div>
-          <p style="color:#cfd5e1;font-size:16px;margin-top:16px">MECC will respond within 48 hours with a proposed agenda for our first conversation. If your message crossed a weekend, on Monday.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer class="footer" style="padding-top:64px">
-  <div class="container">
-    <div class="footer-legal" style="margin-top:0;border-top:0;padding-top:0">
-      <div>© 2026 Modernized Equity Compliance Consulting Inc. · Toronto, Ontario, Canada</div>
-      <div><a href="accessibility.html" style="display:inline-block;margin-right:18px">Accessibility</a><a href="#" style="display:inline-block;margin-right:18px">Privacy</a><a href="#" style="display:inline-block">Terms</a></div>
-    </div>
-  </div>
-</footer>
-
-<style>
-body.bg-dark { color: #e8ecf3; }
-.contact-hero { padding: 160px 0 140px; min-height: 100vh; }
-.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
-.contact-left { padding-top: 40px; }
-
-.sig { margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--rule); display: flex; flex-direction: column; gap: 24px; }
-.sig-row { display: flex; gap: 48px; flex-wrap: wrap; }
-.sig-row > div { display: flex; flex-direction: column; gap: 6px; }
-.sig .mono { color: var(--gold); font-size: 10.5px; }
-
-.contact-form { background: var(--navy-2); border: 1px solid var(--rule); padding: 48px; }
-.ff { margin-bottom: 24px; }
-.ff label { display: block; font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px; }
-.ff input, .ff textarea {
-  width: 100%;
-  background: transparent;
-  border: 0; border-bottom: 1px solid var(--rule);
-  padding: 10px 0; color: #fff; font: inherit; font-size: 17px;
-  transition: border-color 180ms;
-}
-.ff textarea { border: 1px solid var(--rule); padding: 14px; resize: vertical; }
-.ff input:focus, .ff textarea:focus { outline: none; border-bottom-color: var(--gold); }
-.ff textarea:focus { border-color: var(--gold); }
-.ff input::placeholder, .ff textarea::placeholder { color: var(--muted-on-dark); }
-
-.sent { display: none; background: var(--navy-2); border: 1px solid var(--gold); padding: 48px; }
-.sent.on { display: block; }
-.contact-form.hidden { display: none; }
-
-@media (max-width: 980px) {
-  .contact-grid { grid-template-columns: 1fr; gap: 48px; }
-  .contact-hero { padding: 120px 0 80px; }
-}
-</style>
-<script src="assets/site.js"></script>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="w">
+<a href="index.html"><img src="assets/mecc_logo_horizontal_light.svg" alt="MECC home" width="162" height="46"></a>
+<button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="courses.html">Courses</a><a href="academy.html">Academy</a><a href="webinars.html">Webinars</a><a href="strategy.html">Equity strategy</a><a href="about.html">About</a><a class="talk" href="contact.html" aria-current=page>Talk to us</a></nav>
+</div></header>
+<main id="main">
+<div class="head"><div class="w two"><div><h1>Tell us what you are dealing with</h1><p class="lead">A sentence or two is enough. We will reply with questions or a time to talk.</p>
+<form class="form" id="contact" novalidate style="margin-top:36px">
+<div><label for="name">Your name</label><input id="name" autocomplete="name" required aria-describedby="e-name"><div class="err" id="e-name"></div></div>
+<div><label for="org">Organization</label><input id="org" autocomplete="organization" required aria-describedby="e-org"><div class="err" id="e-org"></div></div>
+<div><label for="topic">What is it about?</label><select id="topic"><option value="course">A course</option><option value="academy">MECC Academy</option><option value="webinar">Webinars</option><option value="strategy">Equity strategy</option><option value="other">Something else</option></select></div>
+<div><label for="msg">What do you need?</label><textarea id="msg" rows="5" required aria-describedby="e-msg"></textarea><div class="err" id="e-msg"></div></div>
+<div><button class="btn">Open this in my email app</button><p class="small" style="margin-top:14px" id="done" aria-live="polite">Your message is sent from your own email. This website does not store it.</p></div>
+</form></div>
+<div><h2 style="font-size:27px">Email us directly</h2><p><a href="mailto:admin@m-ecc.com" style="font-size:21px">admin@m-ecc.com</a></p><p>We aim to reply within two business days.</p><h2 style="font-size:27px;margin-top:40px">Helpful to include</h2><ul><li>Who needs the training, and how many people</li><li>Any deadline</li><li>The wording of the request, if someone asked you for proof</li></ul><h2 style="font-size:27px;margin-top:40px">Need another format?</h2><p>Tell us what works for you, such as a phone call, captions or a plain text email.</p></div></div></div>
+</main>
+<footer><div class="w">
+<div class="foot">
+<div><img src="assets/mecc_logo_horizontal_dark.svg" alt="MECC" width="170" height="48"><p>Modernized Equity Compliance Consulting Inc.<br>Mississauga, Ontario</p><p><a href="mailto:admin@m-ecc.com">admin@m-ecc.com</a></p></div>
+<ul><li><a href="courses.html">Courses</a></li><li><a href="academy.html">Academy</a></li><li><a href="webinars.html">Webinars</a></li><li><a href="strategy.html">Equity strategy</a></li></ul>
+<ul><li><a href="proof.html">Who needs proof</a></li><li><a href="sample.html">Sample lesson</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+</div>
+<div class="legal"><span>© 2026 Modernized Equity Compliance Consulting Inc.</span><a href="accessibility.html">Accessibility</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+</div></footer>
+<script src="assets/site.js?v=3"></script>
 <script>
-document.getElementById('contact-form').addEventListener('submit', function(e) {
-  e.preventDefault();
-  var form = e.target;
-  var btn = form.querySelector('button[type="submit"]');
-  btn.disabled = true;
-  btn.textContent = 'Sending…';
-
-  fetch(form.action, {
-    method: 'POST',
-    body: new FormData(form),
-    headers: { 'Accept': 'application/json' }
-  }).then(function(res) {
-    if (res.ok) {
-      form.classList.add('hidden');
-      var sent = document.getElementById('sent');
-      sent.classList.add('on');
-      sent.setAttribute('aria-hidden', 'false');
-    } else {
-      btn.disabled = false;
-      btn.textContent = 'Something went wrong — please try again';
-    }
-  }).catch(function() {
-    btn.disabled = false;
-    btn.textContent = 'Connection error — please try again';
+{
+  const $ = id => document.getElementById(id), topic = $('topic'), asked = new URLSearchParams(location.search).get('topic');
+  if ([...topic.options].some(o => o.value === asked)) topic.value = asked;
+  const need = {name: 'Enter your name.', org: 'Enter your organization.', msg: 'Tell us briefly what you need.'};
+  for (const id in need) $(id).addEventListener('input', () => { $('e-' + id).textContent = ''; $(id).removeAttribute('aria-invalid'); });
+  $('contact').addEventListener('submit', e => {
+    e.preventDefault(); let first;
+    for (const id in need) if (!$(id).value.trim()) { $('e-' + id).textContent = need[id]; $(id).setAttribute('aria-invalid', 'true'); first = first || $(id); }
+    if (first) return first.focus();
+    const body = topic.selectedOptions[0].text + '\n\n' + $('msg').value.trim() + '\n\n' + $('name').value.trim() + '\n' + $('org').value.trim();
+    location.href = 'mailto:admin@m-ecc.com?subject=' + encodeURIComponent('Website: ' + $('org').value.trim()) + '&body=' + encodeURIComponent(body);
+    $('done').textContent = 'Your email app should open with the message ready to send. If it does not, write to admin@m-ecc.com.';
   });
-});
+}
 </script>
 </body>
 </html>
