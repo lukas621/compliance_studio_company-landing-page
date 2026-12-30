@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Contact | MECC</title>
 <meta name="description" content="Contact MECC about training or equity strategy.">
-<link rel="stylesheet" href="assets/site.css?v=4">
+<link rel="stylesheet" href="assets/site.css?v=5">
 <link rel="icon" href="assets/mecc_mark_32.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/mecc_mark_180.png">
 </head>
@@ -14,14 +14,14 @@
 <header class="top"><div class="w">
 <a href="index.html"><img src="assets/mecc_logo_horizontal_light.svg" alt="MECC home" width="162" height="46"></a>
 <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-<nav id="nav" aria-label="Main"><a href="courses.html">Courses</a><a href="academy.html">Academy</a><a href="webinars.html">Webinars</a><a href="strategy.html">Equity strategy</a><a href="about.html">About</a><a class="talk" href="contact.html" aria-current=page>Talk to us</a></nav>
+<nav id="nav" aria-label="Main"><a href="consulting.html">Consulting</a><a href="courses.html">Training</a><a href="webinars.html">Webinars</a><a href="about.html">About</a><a class="talk" href="contact.html" aria-current=page>Talk to us</a></nav>
 </div></header>
 <main id="main">
 <div class="head"><div class="w two"><div><h1>Tell us what you are dealing with</h1><p class="lead">A sentence or two is enough. We will reply with questions or a time to talk.</p>
 <form class="form" id="contact" novalidate style="margin-top:36px">
 <div><label for="name">Your name</label><input id="name" autocomplete="name" required aria-describedby="e-name"><div class="err" id="e-name"></div></div>
 <div><label for="org">Organization</label><input id="org" autocomplete="organization" required aria-describedby="e-org"><div class="err" id="e-org"></div></div>
-<div><label for="topic">What is it about?</label><select id="topic"><option value="course">A course</option><option value="academy">MECC Academy</option><option value="webinar">Webinars</option><option value="strategy">Equity strategy</option><option value="other">Something else</option></select></div>
+<div><label for="topic">What is it about?</label><select id="topic"><option value="consulting">Consulting</option><option value="course">A course</option><option value="academy">MECC Academy</option><option value="webinar">Webinars</option><option value="strategy">Equity strategy</option><option value="other">Something else</option></select></div>
 <div><label for="msg">What do you need?</label><textarea id="msg" rows="5" required aria-describedby="e-msg"></textarea><div class="err" id="e-msg"></div></div>
 <div><button class="btn">Open this in my email app</button><p class="small" style="margin-top:14px" id="done" aria-live="polite">Your message is sent from your own email. This website does not store it.</p></div>
 </form></div>
@@ -30,12 +30,12 @@
 <footer><div class="w">
 <div class="foot">
 <div><img src="assets/mecc_logo_horizontal_dark.svg" alt="MECC" width="170" height="48"><p>Modernized Equity Compliance Consulting Inc.<br>Mississauga, Ontario</p><p><a href="mailto:admin@m-ecc.com">admin@m-ecc.com</a></p></div>
-<ul><li><a href="courses.html">Courses</a></li><li><a href="academy.html">Academy</a></li><li><a href="webinars.html">Webinars</a></li><li><a href="strategy.html">Equity strategy</a></li></ul>
+<ul><li><a href="consulting.html">Consulting</a></li><li><a href="strategy.html">Equity strategy</a></li><li><a href="courses.html">Courses</a></li><li><a href="academy.html">Academy</a></li><li><a href="webinars.html">Webinars</a></li></ul>
 <ul><li><a href="proof.html">Who needs proof</a></li><li><a href="sample.html">Sample lesson</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
 </div>
 <div class="legal"><span>© 2026 Modernized Equity Compliance Consulting Inc.</span><a href="accessibility.html">Accessibility</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
 </div></footer>
-<script src="assets/site.js?v=4"></script>
+<script src="assets/site.js?v=5"></script>
 <script>
 {
   const $ = id => document.getElementById(id), topic = $('topic'), asked = new URLSearchParams(location.search).get('topic');
